@@ -1,6 +1,6 @@
-libsmartcols=2.41.6-r1
-libxml2=2.13.9-r2
+libsmartcols=2.42.4-r3
+libxml2=2.13.9-r5
 libxslt=1.1.43-r4
-lscpu=2.41.6-r1
-py3-lxml-pyc=6.0.2-r1
-py3-lxml=6.0.2-r1
+lscpu=2.42.4-r3
+py3-lxml-pyc=6.2.1-r0
+py3-lxml=6.2.1-r0
